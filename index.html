@@ -1,0 +1,225 @@
+<!DOCTYPE html><html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Agentsaur.com | AI Agent Domain</title>  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&family=Inter:wght@300;500;700&display=swap" rel="stylesheet">  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Inter', sans-serif;
+      background: radial-gradient(circle at top, #0a0a0a, #000);
+      color: white;
+      overflow-x: hidden;
+    }
+
+    /* Animated glow background */
+    .bg-glow {
+      position: fixed;
+      width: 600px;
+      height: 600px;
+      background: radial-gradient(circle, rgba(127,0,255,0.25), transparent 60%);
+      top: -200px;
+      left: -200px;
+      filter: blur(60px);
+      animation: move 12s infinite alternate;
+      z-index: 0;
+    }
+
+    @keyframes move {
+      from { transform: translate(0,0); }
+      to { transform: translate(300px,200px); }
+    }
+
+    /* HERO */
+    .hero {
+      height: 100vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      position: relative;
+      padding: 20px;
+    }
+
+    h1 {
+      font-family: 'Orbitron', sans-serif;
+      font-size: 5rem;
+      letter-spacing: 4px;
+      background: linear-gradient(90deg, #00f0ff, #7f00ff, #ff00ff);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      animation: glowText 3s infinite alternate;
+      z-index: 2;
+    }
+
+    @keyframes glowText {
+      from { filter: drop-shadow(0 0 10px #7f00ff); }
+      to { filter: drop-shadow(0 0 25px #00f0ff); }
+    }
+
+    .tagline {
+      margin-top: 15px;
+      font-size: 1.3rem;
+      opacity: 0.85;
+      z-index: 2;
+      max-width: 700px;
+    }
+
+    .cta {
+      margin-top: 30px;
+      padding: 15px 40px;
+      border: none;
+      border-radius: 40px;
+      background: linear-gradient(90deg, #7f00ff, #00f0ff);
+      color: white;
+      font-size: 1.1rem;
+      cursor: pointer;
+      transition: 0.3s;
+      z-index: 2;
+    }
+
+    .cta:hover {
+      transform: scale(1.15);
+      box-shadow: 0 0 30px #7f00ff;
+    }
+
+    /* SECTIONS */
+    .section {
+      padding: 100px 20px;
+      text-align: center;
+      background: #050505;
+    }
+
+    .section h2 {
+      font-size: 2rem;
+      margin-bottom: 20px;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 25px;
+      margin-top: 40px;
+    }
+
+    .card {
+      padding: 30px;
+      background: rgba(255,255,255,0.05);
+      border: 1px solid rgba(127,0,255,0.2);
+      border-radius: 20px;
+      transition: 0.3s;
+    }
+
+    .card:hover {
+      transform: translateY(-10px);
+      background: rgba(127,0,255,0.25);
+      box-shadow: 0 0 25px rgba(127,0,255,0.4);
+    }
+
+    /* AI TOOL */
+    .tool-box {
+      margin-top: 40px;
+      padding: 30px;
+      border-radius: 20px;
+      background: rgba(255,255,255,0.05);
+      border: 1px solid rgba(0,240,255,0.2);
+      max-width: 600px;
+      margin-left: auto;
+      margin-right: auto;
+    }
+
+    input {
+      width: 80%;
+      padding: 12px;
+      border-radius: 10px;
+      border: none;
+      margin-top: 10px;
+      outline: none;
+    }
+
+    button.small {
+      margin-top: 15px;
+      padding: 10px 20px;
+      border: none;
+      border-radius: 20px;
+      background: #00f0ff;
+      color: black;
+      cursor: pointer;
+      font-weight: bold;
+    }
+
+    .result {
+      margin-top: 15px;
+      font-size: 1.2rem;
+      color: #00f0ff;
+    }
+
+    footer {
+      padding: 40px;
+      text-align: center;
+      background: #000;
+      border-top: 1px solid rgba(255,255,255,0.1);
+    }
+
+    a {
+      color: #00f0ff;
+      text-decoration: none;
+    }
+  </style></head><body><div class="bg-glow"></div><!-- HERO --><div class="hero">
+  <h1>AGENTSAUR</h1>
+  <div class="tagline">A Powerful AI Agent Brand for Dominant AI Systems</div>
+  <button class="cta" onclick="document.getElementById('tool').scrollIntoView({behavior:'smooth'})">
+    Analyze This Domain
+  </button>
+</div><!-- VALUE SECTION --><div class="section">
+  <h2>Built for the AI Agent Era</h2>
+  <div class="grid">
+    <div class="card">AI Agents Platforms</div>
+    <div class="card">Automation & SaaS</div>
+    <div class="card">Autonomous Systems</div>
+    <div class="card">Next-Gen AI Startups</div>
+  </div>
+</div><!-- WHY --><div class="section">
+  <h2>Why Agentsaur?</h2>
+  <div class="grid">
+    <div class="card">Bold & Memorable</div>
+    <div class="card">Power + Intelligence</div>
+    <div class="card">Future-Proof Branding</div>
+  </div>
+</div><!-- AI TOOL --><div class="section" id="tool">
+  <h2>AI Domain Value Estimator</h2>
+  <p>Enter a keyword to estimate brand strength</p>  <div class="tool-box">
+    <input id="keyword" placeholder="e.g. AI, Agent, Automation" />
+    <br/>
+    <button class="small" onclick="estimate()">Analyze</button>
+    <div class="result" id="result"></div>
+  </div>
+</div><!-- CONTACT --><div class="section">
+  <h2>Contact</h2>
+  <p>WhatsApp: +962787459845</p>
+  <p>Email: xraredomain@gmail.com</p>
+  <p>X: <a href="https://x.com/RarePle1" target="_blank">@RarePle1</a></p>
+</div><footer>
+  © Agentsaur.com — AI Agent Era Branding
+</footer><script>
+function estimate() {
+  let kw = document.getElementById('keyword').value.toLowerCase();
+  let score = 50;
+
+  if (kw.includes('ai')) score += 30;
+  if (kw.includes('agent')) score += 40;
+  if (kw.includes('automation')) score += 25;
+  if (kw.includes('saas')) score += 20;
+
+  if (score > 100) score = 100;
+
+  document.getElementById('result').innerHTML = 
+    "Brand Strength Score: " + score + "/100 🔥";
+}
+</script></body>
+</html>
